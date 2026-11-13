@@ -981,6 +981,7 @@ class Metropolis:
             pc.points[0, :], pc.points[1, :], pc.points[2, :]
         )
 
+        # pyrefly: ignore [missing-attribute]
         gt = crop.GetGeoTransform()
         R = np.array([[gt[1], gt[2]], [gt[4], gt[5]]])
         t = np.array([[gt[0]], [gt[3]]])
