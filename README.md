@@ -19,7 +19,7 @@ pip install git+https://github.com/mapillary/metropolis_sdk.git
 or from source:
 ```bash
 git clone https://github.com/mapillary/metropolis_sdk.git
-cd metropolis
+cd metropolis_sdk
 pip install -r requirements.txt
 python setup.py install
 ```
@@ -50,7 +50,7 @@ so we give the users full control on which slices to generate. This is achieved 
 the `metropolis_crop_point_clouds` script:
 
 ```bash
-$ crop_point_clouds --help
+$ metropolis_crop_point_clouds --help
 usage: metropolis_crop_point_clouds
     [-h] [--metroplois_root_dir METROPLOIS_ROOT_DIR]
     [--sensor_string SENSOR_STRING]
